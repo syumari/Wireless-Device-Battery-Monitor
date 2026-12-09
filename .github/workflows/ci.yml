@@ -1,6 +1,6 @@
 # Builds and tests BatteryHub on every push and pull request (Windows, MSVC toolchain).
 # The setup is built with the freshly built program embedded and uploaded as an artifact.
-name: CI
+name: Windows hardware test build
 
 on:
   push:
